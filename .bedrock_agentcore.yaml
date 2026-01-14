@@ -1,0 +1,118 @@
+default_agent: rrb_agentcore_memory
+agents:
+  rrb_agentcore:
+    name: rrb_agentcore
+    entrypoint: C:/QUAD_PROJECTS/AGENTCORE-TUTORIAL/AGENTCORE/01_agentcore_runtime.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\QUAD_PROJECTS\AGENTCORE-TUTORIAL\AGENTCORE
+    aws:
+      execution_role: arn:aws:iam::116163866155:role/AmazonBedrockAgentCoreSDKRuntime-ap-south-1-4ab5782291
+      execution_role_auto_create: false
+      account: '116163866155'
+      region: ap-south-1
+      ecr_repository: 116163866155.dkr.ecr.ap-south-1.amazonaws.com/bedrock-agentcore-rrb_agentcore
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: rrb_agentcore-oBqS7ADmsw
+      agent_arn: arn:aws:bedrock-agentcore:ap-south-1:116163866155:runtime/rrb_agentcore-oBqS7ADmsw
+      agent_session_id: 8c4564f5-f694-48e2-a7d0-8f3f4e416e8d
+    codebuild:
+      project_name: bedrock-agentcore-rrb_agentcore-builder
+      execution_role: arn:aws:iam::116163866155:role/AmazonBedrockAgentCoreSDKCodeBuild-ap-south-1-4ab5782291
+      source_bucket: bedrock-agentcore-codebuild-sources-116163866155-ap-south-1
+    memory:
+      mode: NO_MEMORY
+      memory_id: null
+      memory_arn: null
+      memory_name: null
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
+  rrb_agentcore_memory:
+    name: rrb_agentcore_memory
+    entrypoint: C:/QUAD_PROJECTS/AGENTCORE-TUTORIAL/AGENTCORE/02_agentcore_memory.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\QUAD_PROJECTS\AGENTCORE-TUTORIAL\AGENTCORE
+    aws:
+      execution_role: arn:aws:iam::116163866155:role/AmazonBedrockAgentCoreSDKRuntime-ap-south-1-6abdadd4d0
+      execution_role_auto_create: false
+      account: '116163866155'
+      region: ap-south-1
+      ecr_repository: 116163866155.dkr.ecr.ap-south-1.amazonaws.com/bedrock-agentcore-rrb_agentcore_memory
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: rrb_agentcore_memory-Rir84nE3ps
+      agent_arn: arn:aws:bedrock-agentcore:ap-south-1:116163866155:runtime/rrb_agentcore_memory-Rir84nE3ps
+      agent_session_id: 73ba2ee9-14ab-4890-873c-78f9b287b5ec
+    codebuild:
+      project_name: bedrock-agentcore-rrb_agentcore_memory-builder
+      execution_role: arn:aws:iam::116163866155:role/AmazonBedrockAgentCoreSDKCodeBuild-ap-south-1-6abdadd4d0
+      source_bucket: bedrock-agentcore-codebuild-sources-116163866155-ap-south-1
+    memory:
+      mode: STM_AND_LTM
+      memory_id: agentcore_rrb_memory-yewBri2KZS
+      memory_arn: null
+      memory_name: rrb_agentcore_memory_memory
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
