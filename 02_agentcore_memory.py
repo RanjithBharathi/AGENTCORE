@@ -27,8 +27,8 @@ _ = load_dotenv()
 
 app = BedrockAgentCoreApp()
 # AgentCore Memory Configuration
-REGION = "ap-south-1"
-MEMORY_ID = "agentcore_rrb_memory-yewBri2KZS"
+REGION = os.getenv("REGION")
+MEMORY_ID = os.getenv("MEMORY_ID")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 # Initialize memory components

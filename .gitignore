@@ -1,0 +1,4 @@
+.env
+.venv/
+.bedrock_agentcore/
+
